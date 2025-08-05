@@ -1,0 +1,42 @@
+#logo {
+
+width: 100px;
+
+
+
+}
+
+#body {
+
+background-color: #01041b;
+color: aliceblue;
+
+
+}
+
+
+#person {
+width: 200px;
+height: 249px;
+
+
+}
+
+
+#shirts {
+width: 200px;
+margin-top: 1px;
+
+}
+
+
+
+#copyright {
+    position: fixed;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 999;
+}
+
+
